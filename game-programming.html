@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Game Programming | Jingtong Liu’s Portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="banner"><a href="index.html">Jingtong Liu’s Portfolio</a></header>
+<div class="layout">
+<div class="side">
+  <nav aria-label="Sections">
+    <a href="index.html">Home</a>
+    <a href="game-design.html">Game Design</a>
+    <a href="game-programming.html" aria-current="page">Game Programming</a>
+    <a href="character-animation.html">Character Animation</a>
+    <a href="world-building.html">World Building</a>
+    <a href="character-design.html">Character Design</a>
+    <a href="background-environment-design.html">Background/<wbr>Environment Design</a>
+  </nav>
+</div>
+<main>
+<h1>Game Programming</h1>
+<article class="cirque">
+  <h2>Cirque des Ombres</h2>
+  <p class="meta">2D top-down maze game. Unity and C#, 2026.</p>
+  <div class="two">
+    <video controls preload="none" poster="assets/cirque.jpg" src="assets/cirque.mp4" aria-label="Gameplay video of Cirque des Ombres"></video>
+    <div><p>A college student is trapped in an old, haunted circus maze. Reach the exit while avoiding the clown creatures, or defeat them by throwing playing cards.</p>
+    <p>Juggling balls lie on the ground and fall from popped balloons. Axes break through boarded-up doors.</p>
+    <p><b>Move</b> with W A S D. <b>Throw a card</b> with the left mouse button.</p></div>
+  </div>
+  <div class="sprites" role="img" aria-label="Pixel art sprites: player, clown, jack-in-the-box, balloon, cat, juggling ball and axe"><i style="background-image:url(assets/px-PlayerCharacter.png)"></i><i style="background-image:url(assets/px-EnemyNPC.png)"></i><i style="background-image:url(assets/px-goomba.png)"></i><i style="background-image:url(assets/px-Destructible.png)"></i><i style="background-image:url(assets/px-FriendNPC.png)"></i><i style="background-image:url(assets/px-collectible.png)"></i><i style="background-image:url(assets/px-Axe.png)"></i></div>
+  <div class="notes">
+    <div><h3>Same circus, new rules</h3><p>Carnivale is about a group deciding together. This version puts one person in the maze alone, in real time, with a clown that keeps coming.</p></div>
+    <div><h3>Two kinds of threat</h3><p>One enemy patrols back and forth, so you can time your way past it. The other chases you, so you have to run or fight.</p></div>
+    <div><h3>One verb, three uses</h3><p>Throwing a card stops a clown, pops a balloon and sometimes earns a juggling ball. The same action is both defence and reward.</p></div>
+  </div>
+  <p class="credit">Game design, pixel art and level: Jingtong Liu. Programmed in the Game Programming course at the UCLA Game Lab Summer Institute, starting from the course's Unity base project. Music: Ove Melaa.</p>
+</article>
+<p class="back"><a class="btn" href="index.html">Back to Home</a></p>
+</main>
+</div>
+</body>
+</html>
